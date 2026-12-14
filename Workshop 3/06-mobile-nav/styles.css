@@ -31,11 +31,9 @@ body {
 
 .site-header {
     display: flex;
-    text-align: left;
+    align-items: center;
     justify-content: space-between;
-    background-color: #ffffff;
-    padding: 20px;
-    padding: var(--space-medium,1rem)
+    gap: 1rem;
 }
 .site-navigation ul {
     display: flex;
@@ -153,7 +151,7 @@ section {
     display: none;
 }
 
-@media (max-width: 48rem) {
+@media (max-width: 42rem) {
     .desktop-navigation {
         display: none;
     }
