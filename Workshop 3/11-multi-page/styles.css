@@ -399,3 +399,31 @@ img {
         grid-template-columns: 1fr;
     }
 }
+.site-header {
+    background-color: var(--color-primary);
+}
+.page-content {
+    max-width: 70rem;
+    margin-inline: auto;
+    padding: 2rem 1rem;
+}
+
+.page-content section {
+    margin-block: 2rem;
+}
+
+.page-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    list-style: none;
+    padding: 0;
+}
+
+.page-links a[aria-current="page"] {
+    font-weight: bold;
+    text-decoration: underline;
+}
+@media (max-width: 48rem) {
+    /* Rules here apply when the viewport is 48rem wide or narrower. */
+}
