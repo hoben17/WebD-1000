@@ -1,0 +1,273 @@
+
+:root {
+    --color-primary: #004780;
+    --color-primary-dark: #00345e;
+    --color-text: #14253a;
+    --color-background: #edf2f7;
+    --color_surface: #ffffff;
+    --color-border: #cbd5e1;
+
+
+/* Typography */
+--font-body: Arial, Helvetica, sans-serif;
+--font-size-body: 1rem;
+--font-size-heading: 2rem;
+
+/* Spacing */
+--space-small: 0.5rem;
+--space-medium: 1rem;
+--space-large: 2rem;
+
+/* Shape */
+
+radius-button: 0.5rem;
+}
+
+body {
+    background-color: var(--color-background);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: var(--font-size-body);
+    margin: 0;
+}
+
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+.site-navigation ul {
+    display: flex;
+    flex-direction: row;
+}
+.site-navigation li{
+    list-style-type: none;
+}
+
+.header-layout {
+    display: flex;
+    gap: var(--space-medium, 1rem);
+    max-width: 70rem;
+    margin-inline: auto;
+}
+.site-brand {
+    color: var(--color-primary, #004780);
+    font-size: 1.25rem;
+    font-weight: 700;
+    text-decoration: none;
+}
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav ul {
+    padding-left: 20px
+}
+.site-navigation a {
+    color: var(--color-primary, #004780);
+    text-decoration: none;
+    padding: 0.5rem;
+}
+.site-navigation a:hover {
+    text-decoration: underline;
+}
+main {
+    padding: 20px
+}
+.hero h1 {
+    color: var(--color-primary);
+    font-size: var(--font-size-heading);
+}
+section {
+    margin-bottom: 32px;
+}
+
+.hero {
+    background-color: var(--color-surface);
+    padding: var(--space-large);
+
+}
+.hero-content {
+    max-width: 42rem;
+}
+.hero-eyebrow {
+    color: #004780;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+}
+.hero-description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+}
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    margin-top: 1.5rem;
+}
+.cta{
+    display: inline-block;
+    padding: var(--space-small) var(--space-medium);
+    border-radius: var(--radius-button);
+    text-decoration: none;
+}
+.cta-primary {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+}
+.cta-secondary {
+    background-color: var(--color-surface);
+    color: var(--color-primary);
+    border: 1px solid var(--color-primary);
+}
+.cta-primary:hover {
+    background-color: var(--color-primary-dark);
+}
+.cta:focus-visable {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+.hero-media {
+    margin-top: 1.5rem;
+}
+.hero-media img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+.site-navigation a:focus-visible,
+.site-brand:focus-visible {
+    outline: 3px solid #f37327;
+    outline-offset: 3px;
+}
+
+.mobile-menu {
+    display: none;
+}
+
+@media (max-width: 42rem) {
+    .desktop-navigation {
+        display: none;
+    }
+    .mobile-menu {
+        display: block;
+    }
+}
+.mobile-menu summary {
+    cursor: pointer;
+    padding: var(--space-small, 0.5rem);
+    color: var(--color-primary, #004780);
+    font-weight: bold;
+}
+.mobile-navigation ul {
+    list-style: none;
+    margin: 0;
+    padding: var(--space-small, 0.5rem) 0;
+}
+.features-section {
+    padding: 3rem 1rem;
+    background-color: var(--color-background, #edf2f7);
+}
+.features-inner {
+    max-width: 70rem;
+    margin-inline: auto;
+}
+.features-section h2 {
+    color: var(--color-primary, #004780);
+    margin-bottom: 1.5rem;
+}
+.features-intro {
+    margin-bottom: 1.5rem;
+}
+.feature-cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+.feature-card {
+    flex: 1 1 15rem;
+    min-width: 0;
+    padding: 1.5rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.75rem;
+    background-color: #ffffff;
+}
+.feature-card h3 {
+    color: var(--color-primary, #004780);
+    margin-top: 0;
+}
+.mobile-navigation li + li {
+    margin-top: var(--space-small, 0.5rem);
+}
+.mobile-navigation a {
+    display: block;
+    padding: var(--space-small 0.5rem);
+    color: var(--color-primary, #004780);
+}
+.mobile-navigation a:hover {
+    text-decoration: underline;
+}
+.mobile-menu summary:focus-visible,
+.mobile-navigation a:focus-visible {
+    outline: 3px solid var(--color-primary, #004780);
+    outline-offset: 3px
+}
+/* WS03-08: CSS Grid resource section */
+.resources-section {
+    padding: var(--space-large, 2rem) var(--space-medium, 1rem);
+    background-color: var(--color-background, #edf2f7);
+}
+
+.resources-inner {
+    max-width: 70rem;
+    margin-inline: auto;
+}
+
+.resources-section h2 {
+    color: var(--color-primary, #004780);
+    margin-top: 0;
+}
+
+.resources-intro {
+    margin-bottom: var(--space-large, 2rem);
+}
+
+.resource-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+    gap: var(--space-medium, 1rem);
+}
+
+.resource-card {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 0.75rem;
+    padding: var(--space-medium, 1rem);
+    min-width: 0;
+}
+
+.resource-card h3 {
+    color: var(--color-primary, #004780);
+    margin-top: 0;
+}
+
+.resource-card li {
+    margin-bottom: 0.4rem;
+}
+
+.resource-card dt {
+    font-weight: bold;
+    margin-top: 0.75rem;
+}
+
+.resource-card dd {
+    margin-left: 0;
+}
